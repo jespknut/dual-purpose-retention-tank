@@ -1,0 +1,322 @@
+[
+  {
+    "id": "climate_00",
+    "SI_target": 0.1,
+    "SI_achieved": 0.10204826426946148,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_01",
+    "SI_target": 0.12051282051282051,
+    "SI_achieved": 0.1166265877365274,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_02",
+    "SI_target": 0.14102564102564102,
+    "SI_achieved": 0.1457832346706593,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_03",
+    "SI_target": 0.16153846153846155,
+    "SI_achieved": 0.16036155813772518,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_04",
+    "SI_target": 0.18205128205128207,
+    "SI_achieved": 0.1822290433383241,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_05",
+    "SI_target": 0.20256410256410257,
+    "SI_achieved": 0.20409652853892296,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_06",
+    "SI_target": 0.2230769230769231,
+    "SI_achieved": 0.21867485200598893,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_07",
+    "SI_target": 0.24358974358974358,
+    "SI_achieved": 0.24783149894012077,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_08",
+    "SI_target": 0.2641025641025641,
+    "SI_achieved": 0.26240982240718663,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_09",
+    "SI_target": 0.2846153846153846,
+    "SI_achieved": 0.2842773076077857,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_10",
+    "SI_target": 0.30512820512820515,
+    "SI_achieved": 0.3061447928083845,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_11",
+    "SI_target": 0.32564102564102565,
+    "SI_achieved": 0.3207231162754505,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_12",
+    "SI_target": 0.34615384615384615,
+    "SI_achieved": 0.34987976320958225,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_13",
+    "SI_target": 0.3666666666666667,
+    "SI_achieved": 0.3644580866766481,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_14",
+    "SI_target": 0.38717948717948714,
+    "SI_achieved": 0.386325571877247,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_15",
+    "SI_target": 0.4076923076923077,
+    "SI_achieved": 0.4081930570778459,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_16",
+    "SI_target": 0.42820512820512824,
+    "SI_achieved": 0.4300605422784448,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_17",
+    "SI_target": 0.4487179487179487,
+    "SI_achieved": 0.45192802747904376,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_18",
+    "SI_target": 0.46923076923076923,
+    "SI_achieved": 0.4665063509461097,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_19",
+    "SI_target": 0.4897435897435898,
+    "SI_achieved": 0.48837383614670854,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_20",
+    "SI_target": 0.5102564102564102,
+    "SI_achieved": 0.5102413213473074,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_21",
+    "SI_target": 0.5307692307692308,
+    "SI_achieved": 0.5321088065479063,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_22",
+    "SI_target": 0.5512820512820513,
+    "SI_achieved": 0.5539762917485053,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_23",
+    "SI_target": 0.5717948717948718,
+    "SI_achieved": 0.5685546152155714,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_24",
+    "SI_target": 0.5923076923076923,
+    "SI_achieved": 0.59042210041617,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_25",
+    "SI_target": 0.6128205128205128,
+    "SI_achieved": 0.6122895856167689,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_26",
+    "SI_target": 0.6333333333333333,
+    "SI_achieved": 0.6375972974004805,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_27",
+    "SI_target": 0.6538461538461539,
+    "SI_achieved": 0.6492494615169165,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_28",
+    "SI_target": 0.6743589743589743,
+    "SI_achieved": 0.6724183886171907,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_29",
+    "SI_target": 0.6948717948717948,
+    "SI_achieved": 0.6954085223461656,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_30",
+    "SI_target": 0.7153846153846154,
+    "SI_achieved": 0.715463242461555,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_31",
+    "SI_target": 0.7358974358974358,
+    "SI_achieved": 0.7395423942694361,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_32",
+    "SI_target": 0.7564102564102564,
+    "SI_achieved": 0.7569682892380484,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_33",
+    "SI_target": 0.7769230769230769,
+    "SI_achieved": 0.773878016326596,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_34",
+    "SI_target": 0.7974358974358974,
+    "SI_achieved": 0.7956602625590665,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_35",
+    "SI_target": 0.8179487179487179,
+    "SI_achieved": 0.816614918926077,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_36",
+    "SI_target": 0.8384615384615385,
+    "SI_achieved": 0.8367882710454304,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_37",
+    "SI_target": 0.8589743589743589,
+    "SI_achieved": 0.8562232161416629,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_38",
+    "SI_target": 0.8794871794871795,
+    "SI_achieved": 0.8840774365991068,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  },
+  {
+    "id": "climate_39",
+    "SI_target": 0.9,
+    "SI_achieved": 0.9007506574038783,
+    "annual_rain_mm": 800,
+    "years": 20,
+    "n_days": 7300
+  }
+]
